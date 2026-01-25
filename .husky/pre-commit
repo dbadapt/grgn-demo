@@ -1,0 +1,8 @@
+# Run lint-staged (handles both Go and TypeScript from root)
+npx lint-staged
+
+# Run quick tests (not full coverage)
+echo "Running tests..."
+npm run test:frontend
+npm run test:backend
+
